@@ -1,0 +1,5 @@
+{
+  "name": "SecNews Hub",
+  "description": "Security news aggregator with AI categorization, summarization, and email notifications.",
+  "requestFramePermissions": []
+}
